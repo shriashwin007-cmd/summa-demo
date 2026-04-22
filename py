@@ -1,0 +1,5 @@
+print("welocme to the damm shit")
+city = input("where ae you from\n")
+print(city)
+pet = input("pet name bro\n")
+print(pet + " " + city " ")
